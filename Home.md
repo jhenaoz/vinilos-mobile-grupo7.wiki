@@ -1,6 +1,6 @@
-Grupo7
+# Grupo7
 
-Integrantes:
+**Integrantes:**
 * Alvaro Arlex Perez
 * Alexander Mora
 * Andres Camilo Cardenas
