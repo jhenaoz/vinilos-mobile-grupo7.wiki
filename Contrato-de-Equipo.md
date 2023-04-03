@@ -2,7 +2,11 @@
 
 **Hora**: Domingo 2 Abril 7:00 pm
 
-Asistentes:
+**Asistentes:**
+* Alvaro Arlex Perez
+* Alexander Mora
+* Andres Camilo Cardenas
+* Juan David Henao
 
 ## Acuerdos de Equipo
 1. Reuniones semanales todos los lunes 8:00 pm GMT-5.
