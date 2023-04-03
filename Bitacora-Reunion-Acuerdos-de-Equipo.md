@@ -8,13 +8,13 @@
 * Andres Camilo Cardenas
 * Juan David Henao
 
-Agenda:
+**Agenda:**
 * Verificar asistencia
 * Sesion de brainstorming para acuerdos del equipo
 * Discusion de la sesion y sus acuerdos
 * Elaboracion del contrato con los acuerdos del equipo.
 
-Desarrollo de la reunion:
+**Desarrollo de la reunion:**
 
 Se comienza con una sesion de brainstorming, en la cual se utiliza la herramienta MIRO, para que cada participante proponga sus ideas de acuerdos de equipo.
 
