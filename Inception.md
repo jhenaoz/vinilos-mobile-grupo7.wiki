@@ -1,5 +1,7 @@
 ## Backlog de Producto
 
+#### Tablero de tareas: [Link](https://github.com/users/jhenaoz/projects/1)
+
 | Historia de Usuario | Reponsable | Puntos de Historia | 
 | ------------------- | ---------- | :----------------: |
 | Milestone: Sprint 1 ||
@@ -15,7 +17,7 @@
 | [HU08](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/2)  | Alexander Mora  | 5 |
 
 *_Para conocer las tareas por favor ingresar al detalle de la historia_  
-**_Proyecto_: [Link](https://github.com/users/jhenaoz/projects/1)
+
 ## Mockups
 
 [Link al diseño](https://balsamiq.cloud/smdlwbb/plf6zwz/r326F)
