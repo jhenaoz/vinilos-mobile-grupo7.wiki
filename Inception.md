@@ -1,4 +1,4 @@
-# Backlog de Producto
+## Backlog de Producto
 
 | Historia de Usuario | Reponsable | Puntos de Historia | 
 | ------------------- | ---------- | :----------------: |
@@ -13,3 +13,7 @@
 | Milestone: Sprint 3 ||
 | [HU06](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/6)  | Alvaro Perez    | x |
 | [HU08](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/2)  | Alexander Mora  | 5 |
+
+## Mockups
+
+[Link](https://balsamiq.cloud/smdlwbb/plf6zwz/r326F)
