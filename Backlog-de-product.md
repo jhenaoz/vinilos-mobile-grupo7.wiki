@@ -1,15 +1,15 @@
 # Backlog de product
 
 | Historia de Usuario | Reponsable | Puntos de Historia | 
-| --- | :---: | :---: |
-| **Milestone**: | Sprint 1 ||
+| --- | --- | --- |
+| Milestone: Sprint 1 |
 | [HU01](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/11) | Juan Henao | x |
 | [HU03](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/9) | Andres Cardenas| x |
 | [HU05](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/5) | Alvaro Perez| x |
-| **Milestone**: | Sprint 2 ||
+| Milestone: Sprint 2 ||
 | [HU02](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/12) | Juan Henao | x |
 | [HU04](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/10) | Andres Cardenas | x |
 | [HU07](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/1) | Alexander Mora | 8 |
-| **Milestone**: | Sprint 3 ||
+| Milestone: Sprint 3 ||
 | [HU06](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/6) | Alvaro Perez | x |
 | [HU08](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/2) | Alexander Mora | 5 |
