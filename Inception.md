@@ -1,4 +1,4 @@
-.# Backlog de Producto
+# Backlog de Producto
 
 | Historia de Usuario | Reponsable | Puntos de Historia | 
 | ------------------- | ---------- | :----------------: |
