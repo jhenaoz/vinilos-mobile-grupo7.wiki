@@ -16,4 +16,4 @@
 
 ## Mockups
 
-[Link](https://balsamiq.cloud/smdlwbb/plf6zwz/r326F)
+[Link al diseño](https://balsamiq.cloud/smdlwbb/plf6zwz/r326F)
