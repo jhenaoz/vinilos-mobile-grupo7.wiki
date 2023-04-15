@@ -21,5 +21,6 @@
 ## Mockups
 
 [Link al diseño](https://balsamiq.cloud/smdlwbb/plf6zwz/r326F)
-[Se adjunta el PDF como respaldo de la entrega] 
+
+Se adjunta el PDF como respaldo de la entrega 
 [VINILOS.pdf](https://github.com/jhenaoz/vinilos-mobile-grupo7/files/11240875/VINILOS.pdf)
