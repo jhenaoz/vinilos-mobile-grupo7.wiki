@@ -6,6 +6,6 @@
 * Andres Camilo Cardenas
 * Juan David Henao
 
-# Mockups
+## Mockups
 
 [Link](https://balsamiq.cloud/smdlwbb/plf6zwz/r326F)
