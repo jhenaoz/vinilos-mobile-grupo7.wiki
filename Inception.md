@@ -14,6 +14,7 @@
 | [HU06](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/6)  | Alvaro Perez    | x |
 | [HU08](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/2)  | Alexander Mora  | 5 |
 
+*_Para conocer las tareas por favor ingresar al detalle de la historia_
 ## Mockups
 
 [Link al diseño](https://balsamiq.cloud/smdlwbb/plf6zwz/r326F)
