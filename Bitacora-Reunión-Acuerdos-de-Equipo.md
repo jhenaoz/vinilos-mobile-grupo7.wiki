@@ -1,4 +1,4 @@
-# Reunion de contrato de equipo
+# Reunión de contrato de equipo
 
 **Hora**: Domingo 2 Abril 7:00 pm
 
