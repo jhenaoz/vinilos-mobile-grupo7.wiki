@@ -5,11 +5,11 @@
 | Historia de Usuario | Reponsable | Puntos de Historia | 
 | ------------------- | ---------- | :----------------: |
 | Milestone: Sprint 1 ||
-| [HU01](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/11) | Juan Henao      | x |
+| [HU01](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/11) | Juan Henao      | 4 |
 | [HU03](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/9)  | Andres Cardenas | 4 |
 | [HU05](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/5)  | Alvaro Perez    | 5 |
 | Milestone: Sprint 2 ||
-| [HU02](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/12) | Juan Henao      | x |
+| [HU02](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/12) | Juan Henao      | 5 |
 | [HU04](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/10) | Andres Cardenas | 5 |
 | [HU07](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/1)  | Alexander Mora  | 8 |
 | Milestone: Sprint 3 ||
