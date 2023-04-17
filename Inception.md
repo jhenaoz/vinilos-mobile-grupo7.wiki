@@ -24,3 +24,7 @@
 
 Se adjunta el PDF del diseño totalmente navegable como respaldo de la entrega 
 [VINILOS.pdf](https://github.com/jhenaoz/vinilos-mobile-grupo7/files/11240875/VINILOS.pdf)
+
+## Descripción de tareas en HU ejemplo
+Se hace uso de los checks que ofrece los issues 
+
