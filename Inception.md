@@ -26,5 +26,7 @@ Se adjunta el PDF del diseño totalmente navegable como respaldo de la entrega
 [VINILOS.pdf](https://github.com/jhenaoz/vinilos-mobile-grupo7/files/11240875/VINILOS.pdf)
 
 ## Descripción de tareas en HU ejemplo
-Se hace uso de los checks que ofrece los issues 
+Se hace uso de los checks que ofrece los issues en cada HU se define una descripción con 4 tareas o actividades principales y se van dando check a medida que se van desarrollando esto con el fin de dar un orden mas claro al project
+![image](https://user-images.githubusercontent.com/111259182/232374954-0dc499ef-6c19-4842-91ef-5ca9b5e886a4.png)
+
 
