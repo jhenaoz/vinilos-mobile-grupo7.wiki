@@ -17,6 +17,7 @@
 
 
 **Desarrollo de la reunión:**
+
 Se comienza con los criterios de evaluación de la semana 3 dando prioridad a las autoevaluaciones, coevaluaciones y retrospectiva. Dichas tareas se colocan en el project del equipo para llevar una trazabilidad de todas las actividades realizadas.
 
 Se da claridad a las historias de usuario que se tienen que realizar dentro del sprint 1 y se asegura que los integrantes del equipo tengan instalado en sus ambientes locales todo lo necesario para el inicio del mismo.
