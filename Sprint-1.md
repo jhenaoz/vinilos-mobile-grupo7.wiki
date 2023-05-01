@@ -1,5 +1,6 @@
 ## Diseño y construcción
 
+## Estrategia de pruebas
 
 ## Video prueba compilación y ejecución
 
