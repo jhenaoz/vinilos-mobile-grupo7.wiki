@@ -30,7 +30,7 @@ Objetivo: realizar pruebas funcionales de la app de vinilos.
 
 ## Inventario de pruebas
 | prueba | funcionalidad a probar | Pasos | Resultado Experado
-| ------------------- | ---------- | :----------------: |
+| ------------------- | ---------- | :----------------: | :----------------: |
 | 1 | Consulta de album         | acceder al menu de album sin albumes   | Vista vacia sin elementos |
 | 2 | Consulta de album         | acceder al menu de album con registros | Vista con imagen y nombre de los albumes scrolleable |
 | 3 | Consulta de colecionista  | acceder al menu de colecionista con registros |  Vista con informacion del collecionista |
