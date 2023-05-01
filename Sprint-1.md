@@ -12,6 +12,11 @@
 
 ![image](https://user-images.githubusercontent.com/111259182/235391602-5080bf66-7f7a-4c50-99eb-4f18409916a6.png)
 
+## Diagrama de Componentes de lo Realizado
+
+![class-diagram (2)](https://user-images.githubusercontent.com/111245075/235392563-20e13516-253b-4b5c-8238-482d7bfeee45.png)
+
+
 ## Estrategia de pruebas
 
 Objetivo: realizar pruebas funcionales de la app de vinilos.
