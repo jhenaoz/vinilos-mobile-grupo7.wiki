@@ -1,3 +1,12 @@
+## Alance
+| Historia de Usuario | Reponsable | Puntos de Historia | 
+| ------------------- | ---------- | :----------------: |
+| Milestone: Sprint 1 ||
+| [HU01](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/11) | Juan Henao      | 4 |
+| [HU03](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/9)  | Andres Cardenas | 4 |
+| [HU05](https://github.com/jhenaoz/vinilos-mobile-grupo7/issues/5)  | Alvaro Perez    | 5 |
+
+
 ## Diseño y construcción
 
 ## Estrategia de pruebas
