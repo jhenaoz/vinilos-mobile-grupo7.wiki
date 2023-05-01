@@ -21,7 +21,18 @@
 
 Objetivo: realizar pruebas funcionales de la app de vinilos.
 
-**Dispositivo/simulador a usar:** Google Pixel 3
+## Estrategia de pruebas
+
+Objetivo: realizar pruebas funcionales de la app de vinilos.
+Entorno de pruebas: Simulador Google Pixel 6 , OS Tiramisu (version 33)
+
+## Inventario de pruebas
+| prueba | funcionalidad a probar | Puntos de Historia | 
+| ------------------- | ---------- | :----------------: |
+| 1 | Consulta de album|
+| 2 | Consulta de album      | 4 |
+| 3 | Consulta de performers | 4 |
+| 4 | Consulta de performers    | 5 |
 
 
 ## Video prueba compilación y ejecución
