@@ -8,6 +8,9 @@
 
 
 ## Diseño y construcción
+### Diagrama clases de lo realizado
+
+![image](https://user-images.githubusercontent.com/111259182/235391602-5080bf66-7f7a-4c50-99eb-4f18409916a6.png)
 
 ## Estrategia de pruebas
 
