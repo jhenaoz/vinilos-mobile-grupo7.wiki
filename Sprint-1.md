@@ -44,3 +44,7 @@ Objetivo: realizar pruebas funcionales de la app de vinilos.
 
 ![Prueba](https://user-images.githubusercontent.com/111259182/235388821-2047234f-3451-4bed-83cc-6cc0453a512b.gif)
 
+## Retroespectiva
+![Copy of EX20MT2DA-Starfish (1)](https://user-images.githubusercontent.com/111259182/236705521-8b07b497-9520-4660-a06a-0fb977ec9ecc.jpg)
+
+
