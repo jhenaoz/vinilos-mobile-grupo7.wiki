@@ -1,4 +1,4 @@
-## Alance
+## Alcance
 | Historia de Usuario | Reponsable | Puntos de Historia | 
 | ------------------- | ---------- | :----------------: |
 | Milestone: Sprint 1 ||
