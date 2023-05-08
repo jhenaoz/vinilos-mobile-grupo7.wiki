@@ -44,6 +44,15 @@ Objetivo: realizar pruebas funcionales de la app de vinilos.
 
 ![Prueba](https://user-images.githubusercontent.com/111259182/235388821-2047234f-3451-4bed-83cc-6cc0453a512b.gif)
 
+# Implementación Pruebas Automatizadas con Espresso
+
+## Video de ejecución de prueba automatizada
+[Grabación pruebas Espresso.webm](https://user-images.githubusercontent.com/111245075/236722063-e3f38786-e9fa-4a44-b91a-c353a696f40d.webm)
+
+## Reporte de prueba automatizada
+ 
+![Captura desde 2023-05-07 10-09-06](https://user-images.githubusercontent.com/111245075/236722227-593cfb5c-8eee-487b-8559-552fdfb5c1f6.png)
+
 ## Retroespectiva
 ![Copy of EX20MT2DA-Starfish (1)](https://user-images.githubusercontent.com/111259182/236705521-8b07b497-9520-4660-a06a-0fb977ec9ecc.jpg)
 
