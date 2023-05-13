@@ -1,6 +1,6 @@
 # Bitácora - Reunión Semana #6
 
-**Hora**: Martes 8 Mayo 8:00 pm
+**Hora**: Lunes 8 Mayo 8:00 pm
 
 **Asistentes:**
 * Alvaro Arlex Perez
