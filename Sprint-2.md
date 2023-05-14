@@ -49,7 +49,7 @@
 <li>Step 4 Navegación Collectors (Flujo normal en los dos escenarios)</li>
 <li>Step 5 Carga de detalle de artistas (Aunque no se ve una comparación se evidencia un mejor perfomance la segunda vez que se consulta el detalle de un artista ya visto ya que se guarda en cache por el id del artista)</li>
 
-| Escenario 1         | Escenario 2| 
+| Escenario 1 (Release 1)         | Escenario 2 (Release 2)| 
 | ------------------- | ---------- | 
 |![PruebaSinOptimizaciones-min (1)](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/5fe9980a-21e7-4668-8243-aa300bac044e)|![PruebaConOptimizaciones](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/9c2ec17c-5fb8-4146-abdf-065bc5c93832)|
 
