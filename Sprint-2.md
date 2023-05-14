@@ -38,15 +38,16 @@
 |![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/97ecf061-1974-45ae-9882-0edcdbfc2956) | ![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/413f8a20-dead-41a2-8d9e-b908fc097060) |
 
 ### Comparación rendimiento en release 1 y release 2
-Escenario 1 = Release 1 
-Escenario 2 = Release 2
-Step 1 Ejecución de la aplicación y vista home (Se evidencia una demora en el escenario 1 al cargar los componentes)
-Step 2 Visualizción home y navegacion albums (Flujo normal en los dos escenarios ya que consulta la red para visualización de aristas la segunda ves el escenario 2 tiene un mejor comportamiento gracias a la ayuda del cache)
-Step 3 Navegación Aritstas y visualizacion listado (Flujo normal en los dos escenarios sin embargo al cargar nuevamente ya las imagenes quedan en cache en el escenario 2 lo que se evidencia una flujo en memoria mas aceptable y un nivel de CPU con menos porcentaje de carga)
-Step 4 Navegación Collectors (Flujo normal en los dos escenarios)
-| Antes               | Después    | 
+<ul>
+<li>Step 1 Ejecución de la aplicación y vista home (Se evidencia una demora en el escenario 1 al cargar los componentes)</li>
+<li>Step 2 Visualizción home y navegacion albums (Flujo normal en los dos escenarios, la carga de la información es mas rapida en el flujo 2 ya que ha mejorado su performance, consulta la red para visualización de aristas. En la segunda ves el escenario 2 tiene un mejor comportamiento gracias al cache)</li>
+<li>Step 3 Navegación Aritstas y visualizacion listado (Flujo normal en los dos escenarios, la carga de la información es mas rapida en el flujo 2 ya que ha mejorado su performance, consulta la red para visualización de aristas. En la segunda ves el escenario 2 tiene un mejor comportamiento gracias al cache de las imagenes.)</li>
+<li>Step 4 Navegación Collectors (Flujo normal en los dos escenarios)</li>
+<li>Step 5 Carga de detalle de artistas (Aunque no se ve una comparación se evidencia un mejor perfomance la segunda vez que se consulta el detalle de un artista ya visto ya que se guarda en cache por el id del artista)</li>
+
+| Escenario 1         | Escenario 2| 
 | ------------------- | ---------- | 
-|![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/97ecf061-1974-45ae-9882-0edcdbfc2956) | ![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/413f8a20-dead-41a2-8d9e-b908fc097060) |
+|![PruebaSinOptimizaciones-min (1)](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/5fe9980a-21e7-4668-8243-aa300bac044e)|![PruebaConOptimizaciones](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/9c2ec17c-5fb8-4146-abdf-065bc5c93832)|
 
 ## Estrategia de pruebas
 
