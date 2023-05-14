@@ -53,11 +53,17 @@
 | ------------------- | ---------- | 
 |![PruebaSinOptimizaciones-min (1)](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/5fe9980a-21e7-4668-8243-aa300bac044e)|![PruebaConOptimizaciones](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/9c2ec17c-5fb8-4146-abdf-065bc5c93832)|
 
+## Pruebas de Código para Optimización
+Objetivo: realizar pruebas de rendimiento y optimización de la app de vinilos.
+## Verificación Inicial
+![Captura desde 2023-05-14 14-51-34](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/85db0d98-8d51-499a-bde7-69b9e79ea06b)
+
+## Verificación después de optimizar
+![Captura desde 2023-05-14 16-05-42](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/2e7016a3-a209-4b7f-8a2f-b3ddd6c8e8da)
+
+
 ## Estrategia de pruebas
 
-Objetivo: realizar pruebas funcionales de la app de vinilos.
-
-## Estrategia de pruebas
 
 **Objetivo**: realizar pruebas funcionales de la app de vinilos.
 **Hardware:** Google pixel 6
