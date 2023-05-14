@@ -16,7 +16,8 @@
 
 ### Diagrama de Componentes de lo Realizado
 
-![Diagramas - Documento de visión - Compoonentes](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/421325c4-4d48-48fa-b5a5-f881713d2c76)
+![Diagramas - Documento de visión - Compoonentes (1)](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/6082f3aa-f319-4b56-8534-90f5d0838f41)
+
 
 
 ## Microoptimizaciones y rendimiento
