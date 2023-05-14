@@ -37,6 +37,17 @@
 | ------------------- | ---------- | 
 |![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/97ecf061-1974-45ae-9882-0edcdbfc2956) | ![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/413f8a20-dead-41a2-8d9e-b908fc097060) |
 
+### Comparación rendimiento en release 1 y release 2
+Escenario 1 = Release 1 
+Escenario 2 = Release 2
+Step 1 Ejecución de la aplicación y vista home (Se evidencia una demora en el escenario 1 al cargar los componentes)
+Step 2 Visualizción home y navegacion albums (Flujo normal en los dos escenarios ya que consulta la red para visualización de aristas la segunda ves el escenario 2 tiene un mejor comportamiento gracias a la ayuda del cache)
+Step 3 Navegación Aritstas y visualizacion listado (Flujo normal en los dos escenarios sin embargo al cargar nuevamente ya las imagenes quedan en cache en el escenario 2 lo que se evidencia una flujo en memoria mas aceptable y un nivel de CPU con menos porcentaje de carga)
+Step 4 Navegación Collectors (Flujo normal en los dos escenarios)
+| Antes               | Después    | 
+| ------------------- | ---------- | 
+|![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/97ecf061-1974-45ae-9882-0edcdbfc2956) | ![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/413f8a20-dead-41a2-8d9e-b908fc097060) |
+
 ## Estrategia de pruebas
 
 
