@@ -58,17 +58,59 @@
 
 
 ### Inventario de pruebas
+## Estrategia de pruebas
 
+Objetivo: realizar pruebas funcionales de la app de vinilos.
 
+## Estrategia de pruebas
 
-## Video prueba compilación y ejecución
+**Objetivo**: realizar pruebas funcionales de la app de vinilos.
+**Hardware:** Google pixel 6
+**OS:** Tiramisu (version 33)
+**Herramientas de pruebas**: Simulador de android
+
+## Inventario de pruebas
+| prueba | funcionalidad a probar | Pasos | Resultado Esperado | Resultado de ejecucion
+| ------------------- | ---------- | :----------------: | :----------------: | :----------------:
+| 1 | Consulta de album         | acceder al menu de album sin albumes   | Vista vacia sin elementos |  ✅ |
+| 2 | Consulta de album         | acceder al menu de album con registros | Vista con imagen y nombre de los albumes scrolleable | ✅ |
+| 3 | Consulta de colecionista  | acceder al menu de colecionista con registros |  Vista con informacion del collecionista | ✅ |
+| 4 | Consulta de colecionista  | acceder al menu de colecionista sin registros | Vista vacia sin elementos | ✅ |
+| 5 | Consulta de artistas      | acceder al menu de artistas con registros | Vista con imagen y nombre de los artistas scrolleable | ✅ |
+| 6 | Consulta de artistas      | acceder al menu de artistas sin registros y con error de red o sin internet | Vista de un toast mencionando error de red | ✅ |
+
+## TNT (Técnicas, Niveles y Tipos) de Pruebas
+| Nivel | Tipo | Técnica | Objetivo 
+| ------------------- | ---------- | :----------------: | :----------------:
+| Sistema | Funcional | Manual - Pruebas exploratorias  | Conocer de forma general los módulos de Vinilos app mediante pruebas exploratorias manuales |
+| Sistema | Funcional | Automatizada - Pruebas Con Espresso  | Explorar de forma sistemática Vinilos App haciendo uso de Espresso. |
+| Integración | Funcional | Automatizada - Pruebas Con Test Lab  | Validar el funcionamiento de todos los módulos con eventos aleatorios inyectados por Test Lab. |
+
 
 ## Implementación Pruebas Automatizadas con Espresso
 
-### Video de ejecución de prueba automatizada
+[Grabación pruebas Espresso.webm](https://user-images.githubusercontent.com/111245075/236722063-e3f38786-e9fa-4a44-b91a-c353a696f40d.webm)
+
+## Reporte de prueba automatizada con Espresso
+ 
+![Captura desde 2023-05-07 10-09-06](https://user-images.githubusercontent.com/111245075/236722227-593cfb5c-8eee-487b-8559-552fdfb5c1f6.png)
+
+### Video de ejecución de prueba automatizada Test Lab
+
+Url del video
+
+### Video de prueba automatizada Test Lab por dispositivo
 
 
-### Reporte de prueba automatizada
+https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/d1ff8de1-834d-4b37-9dae-730fa944aec2
+
+
+https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/ed6f6c04-57a6-4e30-a6cc-5854692f3a16
+
+
+https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/775dd614-96dc-42e6-9beb-468c3af6e821
+
+
 
 
 ## Retroespectiva
