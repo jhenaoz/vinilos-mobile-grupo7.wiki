@@ -55,11 +55,6 @@
 
 ## Estrategia de pruebas
 
-
-
-### Inventario de pruebas
-## Estrategia de pruebas
-
 Objetivo: realizar pruebas funcionales de la app de vinilos.
 
 ## Estrategia de pruebas
