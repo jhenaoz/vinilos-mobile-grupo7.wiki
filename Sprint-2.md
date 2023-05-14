@@ -12,7 +12,7 @@
 
 
 
-## Diagrama de Componentes de lo Realizado
+### Diagrama de Componentes de lo Realizado
 
 
 
@@ -21,22 +21,18 @@
 
 
 
-## Estrategia de pruebas
-
-
-
-## Inventario de pruebas
+### Inventario de pruebas
 
 
 
 ## Video prueba compilación y ejecución
 
-# Implementación Pruebas Automatizadas con Espresso
+## Implementación Pruebas Automatizadas con Espresso
 
-## Video de ejecución de prueba automatizada
+### Video de ejecución de prueba automatizada
 
 
-## Reporte de prueba automatizada
+### Reporte de prueba automatizada
 
 
 ## Retroespectiva
