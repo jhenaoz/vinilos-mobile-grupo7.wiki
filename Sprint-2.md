@@ -84,8 +84,8 @@ Objetivo: realizar perfilamiento para optimización de la app de vinilos.
 | Nivel | Tipo | Técnica | Objetivo 
 | ------------------- | ---------- | :----------------: | :----------------:
 | Sistema | Funcional | Manual - Pruebas exploratorias  | Conocer de forma general los módulos de Vinilos app mediante pruebas exploratorias manuales |
-| Sistema | Funcional | Automatizada - Pruebas Con Espresso  | Explorar de forma sistemática Vinilos App haciendo uso de Espresso. |
-| Integración | Funcional | Automatizada - Pruebas Con Test Lab  | Validar el funcionamiento de todos los módulos con eventos aleatorios inyectados por Test Lab. |
+| Sistema | Funcional | Automatizada - Pruebas de Interfaz Gráfica con Espresso  | Explorar de forma sistemática Vinilos App haciendo uso de Espresso. |
+| Integración | Funcional | Automatizada - Pruebas de Reconocicimiento con Test Lab  | Validar el funcionamiento de todos los módulos con eventos aleatorios inyectados por Test Lab. |
 
 
 ## Implementación Pruebas Automatizadas con Espresso
