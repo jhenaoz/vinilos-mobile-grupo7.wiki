@@ -98,7 +98,7 @@ Objetivo: realizar perfilamiento para optimización de la app de vinilos.
 
 ### Video de ejecución de prueba automatizada Test Lab
 
-[Url del video] (https://uniandes-my.sharepoint.com/:v:/g/personal/aa_perezm12_uniandes_edu_co/EZMyzBgIw0tNqcq1HeUPdPgB8fhJey43576lrprYiS9u4g?e=MOuWeP)
+https://uniandes-my.sharepoint.com/:v:/g/personal/aa_perezm12_uniandes_edu_co/EZMyzBgIw0tNqcq1HeUPdPgB8fhJey43576lrprYiS9u4g?e=MOuWeP
 
 ### Video de prueba automatizada Test Lab por dispositivo
 
