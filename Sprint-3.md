@@ -15,6 +15,7 @@
 
 ### Diagrama de Componentes de lo Realizado
 
+![Diagramas - Documento de visión - Compoonentes (2)](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/3eb2609e-abe2-4d7e-a5a5-f5d303814a43)
 
 
 
