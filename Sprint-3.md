@@ -51,9 +51,16 @@ Objetivo: realizar perfilamiento para optimización de la app de vinilos.
 
 ## Verificación después de optimizar
 
+## Pruebas de accesibilidad con ayuda de aplicación
+
+Reporte de las pruebas de accesibilidad en dispositivo android:
+
+[results_Vinilos_2023-05-27-14_20_41.zip](https://github.com/jhenaoz/vinilos-mobile-grupo7/files/11582908/results_Vinilos_2023-05-27-14_20_41.zip)
+
 
 
 ## Estrategia de pruebas
+
 
 
 **Objetivo**: realizar pruebas funcionales de la app de vinilos.
