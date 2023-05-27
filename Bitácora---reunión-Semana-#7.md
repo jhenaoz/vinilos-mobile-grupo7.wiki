@@ -1,4 +1,4 @@
-# Bitácora - Reunión Semana #7
+# Bitácora - reunión Semana #7
 
 **Hora**: Lunes 15 Mayo 8:00 pm
 
