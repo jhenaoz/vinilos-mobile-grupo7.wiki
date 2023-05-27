@@ -8,6 +8,7 @@
 
 ## Diseño y construcción
 ### Diagrama clases de lo realizado
+![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/8214aa21-41fe-439e-99c2-681accb7d0ef)
 
 
 
