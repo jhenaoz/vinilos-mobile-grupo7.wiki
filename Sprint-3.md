@@ -22,7 +22,7 @@
 ## Microoptimizaciones y rendimiento
 ### Ejecución Lint 
 
-| Antes               | 
+| Antes      | 
 | ------------------- | 
 |
 ![Captura desde 2023-05-27 11-01-27](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/b6bce4f6-b7f8-4484-b83e-78d930fa4d71)
