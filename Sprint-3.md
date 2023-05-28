@@ -86,17 +86,17 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 | 6 | Consulta de artistas      | acceder al menu de artistas sin registros y con error de red o sin internet | Vista de un toast mencionando error de red | ✅ |
 
 ## Presupuesto de Pruebas
-| Nivel | Tipo | Técnica | Objetivo 
-| ------------------- | ---------- | :----------------: | :----------------:
 
 ## TNT (Técnicas, Niveles y Tipos) de Pruebas
-| Recurso | Cantidad | Costo Hora (USD) | Total Horas | Costo Total (USD) |
-| -------------------|------------------|-------------|-------------------|
+| Recurso | Cantidad | Costo Hora (USD) | Total Horas | Costo Total (USD) 
+| ------------------- | ---------- | :----------------: | :----------------: | :----------------:
 |Test Senior| 4 | 3.92 | 4 |$62.72|
 |           |   |  Total   |$62.72|
 
 De acuerdo con talent.com un Tester senior gana en promedio $18.132 COP por hora, lo que corresponde a $3.92 USD. Extraído de: [Talent.com.](https://co.talent.com/salary?job=tester+senior)
 
+| Nivel | Tipo | Técnica | Objetivo 
+| ------------------- | ---------- | :----------------: | :----------------:
 | Sistema | Funcional | Manual - Pruebas exploratorias  | Conocer de forma general los módulos de Vinilos app mediante pruebas exploratorias manuales |
 | Sistema | Funcional | Automatizada - Pruebas de Interfaz Gráfica con Espresso  | Explorar de forma sistemática Vinilos App haciendo uso de Espresso. |
 | Integración | Funcional | Automatizada - Pruebas de Reconocicimiento con Test Lab  | Validar el funcionamiento de todos los módulos con eventos aleatorios inyectados por Test Lab. |
