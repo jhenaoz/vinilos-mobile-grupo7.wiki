@@ -86,10 +86,17 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 | 6 | Consulta de artistas      | acceder al menu de artistas sin registros y con error de red o sin internet | Vista de un toast mencionando error de red | ✅ |
 
 ## Presupuesto de Pruebas
-
-## TNT (Técnicas, Niveles y Tipos) de Pruebas
 | Nivel | Tipo | Técnica | Objetivo 
 | ------------------- | ---------- | :----------------: | :----------------:
+
+## TNT (Técnicas, Niveles y Tipos) de Pruebas
+| Recurso | Cantidad | Costo Hora (USD) | Total Horas | Costo Total (USD) |
+| -------------------|------------------|-------------|-------------------|
+|Test Senior| 4 | 3.92 | 4 |$62.72|
+|           |   |  Total   |$62.72|
+
+De acuerdo con talent.com un Tester senior gana en promedio $18.132 COP por hora, lo que corresponde a $3.92 USD. Extraído de: [Talent.com.](https://co.talent.com/salary?job=tester+senior)
+
 | Sistema | Funcional | Manual - Pruebas exploratorias  | Conocer de forma general los módulos de Vinilos app mediante pruebas exploratorias manuales |
 | Sistema | Funcional | Automatizada - Pruebas de Interfaz Gráfica con Espresso  | Explorar de forma sistemática Vinilos App haciendo uso de Espresso. |
 | Integración | Funcional | Automatizada - Pruebas de Reconocicimiento con Test Lab  | Validar el funcionamiento de todos los módulos con eventos aleatorios inyectados por Test Lab. |
@@ -103,7 +110,7 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 
 ### Video de ejecución de prueba automatizada Test Lab
 
-https://uniandes-my.sharepoint.com/:v:/g/personal/aa_perezm12_uniandes_edu_co/Ecs--iokJ3ZAt1ZBn1gbvgMBK28VJi8kuLgYpKTHWBx9Vw?e=1K7COF
+[Video TestLab Vinilos] (https://uniandes-my.sharepoint.com/:v:/g/personal/aa_perezm12_uniandes_edu_co/Ecs--iokJ3ZAt1ZBn1gbvgMBK28VJi8kuLgYpKTHWBx9Vw?e=1K7COF)
 
 ## Retroespectiva
 
