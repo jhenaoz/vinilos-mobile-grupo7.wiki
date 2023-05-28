@@ -134,7 +134,8 @@ https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/ed6f6c04-57a6-
 https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/775dd614-96dc-42e6-9beb-468c3af6e821
 
 ## Retroespectiva
-![Copy of EX20MT2DA-Starfish (1)](https://user-images.githubusercontent.com/111259182/236705521-8b07b497-9520-4660-a06a-0fb977ec9ecc.jpg)
+![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/2055110/5413c204-f6e0-458d-96e9-e2a56bd9a005)
+
 
 
 
