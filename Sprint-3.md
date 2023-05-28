@@ -81,6 +81,7 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 | 5 | Consulta de artistas      | acceder al menu de artistas con registros | Vista con imagen y nombre de los artistas scrolleable | ✅ |
 | 6 | Consulta de artistas      | acceder al menu de artistas sin registros y con error de red o sin internet | Vista de un toast mencionando error de red | ✅ |
 | 7 | Detalle de Coleccionistas| acceder desde coleccionistas para ver el detalle del coleccionista seleccionado| Vista de información del coleccionista | ✅ |
+| 8 | Asociar pista a un album| acceder desde un album para asociar una pista| Vista de información de la pista asociada | ✅ |
 
 ## Presupuesto de Pruebas
 | Recurso | Cantidad | Costo Hora (USD) | Total Horas | Costo Total (USD) 
