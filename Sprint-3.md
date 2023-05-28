@@ -10,14 +10,9 @@
 ### Diagrama clases de lo realizado
 ![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/8214aa21-41fe-439e-99c2-681accb7d0ef)
 
-
-
-
 ### Diagrama de Componentes de lo Realizado
 
 ![Diagramas - Documento de visión - Compoonentes (2)](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/3eb2609e-abe2-4d7e-a5a5-f5d303814a43)
-
-
 
 ## Microoptimizaciones y rendimiento
 ### Ejecución Lint 
@@ -44,11 +39,17 @@
 |![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/97ecf061-1974-45ae-9882-0edcdbfc2956) | ![image](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/413f8a20-dead-41a2-8d9e-b908fc097060) |
 
 ### Comparación rendimiento en release 1 y release 2
-
+<ul>
+<li>Step 1 Ejecución de la aplicación y vista home (Se evidencia una demora en el escenario 1 al cargar los componentes)</li>
+<li>Step 2 Visualizción home y navegacion albums (Flujo normal en los dos escenarios, la carga de la información es mas rapida en el flujo 2 ya que ha mejorado su performance, consulta la red para visualización de aristas. En la segunda ves el escenario 2 tiene un mejor comportamiento gracias al cache)</li>
+<li>Step 3 Navegación Aritstas y visualizacion listado (Flujo normal en los dos escenarios, la carga de la información es mas rapida en el flujo 2 ya que ha mejorado su performance, consulta la red para visualización de aristas. En la segunda ves el escenario 2 tiene un mejor comportamiento gracias al cache de las imagenes.)</li>
+<li>Step 4 Navegación Collectors (Flujo normal en los dos escenarios)</li>
+<li>Step 5 Carga de detalle de artistas (Aunque no se ve una comparación se evidencia un mejor perfomance la segunda vez que se consulta el detalle de un artista ya visto ya que se guarda en cache por el id del artista)</li>
 
 | Escenario 1 (Release 1)         | Escenario 2 (Release 2)| 
 | ------------------- | ---------- | 
-|||
+|![PruebaSinOptimizaciones-min (1)](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/5fe9980a-21e7-4668-8243-aa300bac044e)|![PruebaConOptimizaciones](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111259182/9c2ec17c-5fb8-4146-abdf-065bc5c93832)|
+
 
 ## Pruebas Perfilamiento de Código para Optimización
 ### Objetivo: realizar perfilamiento para optimización de la app de vinilos.
