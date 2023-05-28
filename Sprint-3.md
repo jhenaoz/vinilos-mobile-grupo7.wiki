@@ -24,7 +24,6 @@
 
 | Antes      | 
 | ------------------- | 
-|
 ![Captura desde 2023-05-27 11-01-27](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/b6bce4f6-b7f8-4484-b83e-78d930fa4d71)
 |
 | Después    | 
@@ -33,9 +32,14 @@
 |
 
 ### Limpiar Recursos 
-| Antes               | Después    | 
-| ------------------- | ---------- | 
-|| |
+| Antes             | 
+| ------------------- |
+![Captura desde 2023-05-27 21-02-30](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/1bff7310-8efc-4fc8-bab1-63c079bbfe7b)
+|
+| Antes             | 
+| ------------------- |
+![Captura desde 2023-05-27 21-03-52](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/70b053f8-671e-4a32-b02b-e0e7760b7267)
+ |
 
 
 ### Modificación ciclo  de procesamiento del servidor
@@ -53,9 +57,10 @@
 ## Pruebas Perfilamiento de Código para Optimización
 Objetivo: realizar perfilamiento para optimización de la app de vinilos.
 ## Verificación Inicial
-
+![Captura desde 2023-05-14 14-51-34](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/85db0d98-8d51-499a-bde7-69b9e79ea06b)
 
 ## Verificación después de optimizar
+![Captura desde 2023-05-14 16-05-42](https://github.com/jhenaoz/vinilos-mobile-grupo7/assets/111245075/2e7016a3-a209-4b7f-8a2f-b3ddd6c8e8da)
 
 ## Pruebas de accesibilidad con ayuda de aplicación
 
@@ -63,11 +68,7 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 
 [results_Vinilos_2023-05-27-14_20_41.zip](https://github.com/jhenaoz/vinilos-mobile-grupo7/files/11582908/results_Vinilos_2023-05-27-14_20_41.zip)
 
-
-
 ## Estrategia de pruebas
-
-
 
 **Objetivo**: realizar pruebas funcionales de la app de vinilos.
 **Hardware:** Google pixel 6
@@ -77,7 +78,14 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 ## Inventario de pruebas
 | prueba | funcionalidad a probar | Pasos | Resultado Esperado | Resultado de ejecucion
 | ------------------- | ---------- | :----------------: | :----------------: | :----------------:
+| 1 | Consulta de album         | acceder al menu de album sin albumes   | Vista vacia sin elementos |  ✅ |
+| 2 | Consulta de album         | acceder al menu de album con registros | Vista con imagen y nombre de los albumes scrolleable | ✅ |
+| 3 | Consulta de colecionista  | acceder al menu de colecionista con registros |  Vista con informacion del collecionista | ✅ |
+| 4 | Consulta de colecionista  | acceder al menu de colecionista sin registros | Vista vacia sin elementos | ✅ |
+| 5 | Consulta de artistas      | acceder al menu de artistas con registros | Vista con imagen y nombre de los artistas scrolleable | ✅ |
+| 6 | Consulta de artistas      | acceder al menu de artistas sin registros y con error de red o sin internet | Vista de un toast mencionando error de red | ✅ |
 
+## Presupuesto de Pruebas
 
 ## TNT (Técnicas, Niveles y Tipos) de Pruebas
 | Nivel | Tipo | Técnica | Objetivo 
@@ -88,22 +96,14 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 
 
 ## Implementación Pruebas Automatizadas con Espresso
-
-
+[Grabación pruebas Espresso.webm](https://user-images.githubusercontent.com/111245075/236722063-e3f38786-e9fa-4a44-b91a-c353a696f40d.webm)
 
 ## Reporte de prueba automatizada con Espresso
- 
-
+![Captura desde 2023-05-07 10-09-06](https://user-images.githubusercontent.com/111245075/236722227-593cfb5c-8eee-487b-8559-552fdfb5c1f6.png)
 
 ### Video de ejecución de prueba automatizada Test Lab
 
-
-
-### Video de prueba automatizada Test Lab por dispositivo
-
-
-
-
+https://uniandes-my.sharepoint.com/:v:/g/personal/aa_perezm12_uniandes_edu_co/Ecs--iokJ3ZAt1ZBn1gbvgMBK28VJi8kuLgYpKTHWBx9Vw?e=1K7COF
 
 ## Retroespectiva
 
