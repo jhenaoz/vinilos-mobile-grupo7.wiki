@@ -86,15 +86,34 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 | 6 | Consulta de artistas      | acceder al menu de artistas sin registros y con error de red o sin internet | Vista de un toast mencionando error de red | ✅ |
 
 ## Presupuesto de Pruebas
-
-## TNT (Técnicas, Niveles y Tipos) de Pruebas
 | Recurso | Cantidad | Costo Hora (USD) | Total Horas | Costo Total (USD) 
 | ------------------- | ---------- | :----------------: | :----------------: | :----------------:
-|Test Senior| 4 | 3.92 | 4 |$62.72|
-|           |   |  Total   |$62.72|
+|Test Senior| 4 | 3.92* | 4     |$62.72|
+|           |   |      | Total |$62.72|
 
-De acuerdo con talent.com un Tester senior gana en promedio $18.132 COP por hora, lo que corresponde a $3.92 USD. Extraído de: [Talent.com.](https://co.talent.com/salary?job=tester+senior)
+* De acuerdo con talent.com un Tester senior gana en promedio $18.132 COP por hora, lo que corresponde a $3.92 USD. Extraído de: [Talent.com.](https://co.talent.com/salary?job=tester+senior)
 
+Recursos Humanos 
+
+Para este presupuesto se cuenta con cuatro ingenieros tester senior (4 horas/persona) con el siguiente perfil: 
+Conocimiento de cómo diseñar estrategia de pruebas y plan de pruebas. 
+Conocimiento en diseño y ejecución de pruebas manuales 
+Conocimiento de diseño y ejecución de pruebas automatizadas utilizando Espresso y Test Lab 
+Se asume que cada ingeniero automatizador ya cuenta con equipo de cómputo. 
+
+Recursos Computacionales 
+
+Para este presupuesto cada ingeniero cuenta con un equipo de cómputo propio con las siguientes características: 
+Procesador Intel Core i7 1135-67 4.2 GHZ de 10a generación. 
+16 GB de RAM 
+512 GB de SSD 
+Conexión a internet por fibra óptica. 
+
+Nota: el sistema operativo puede variar en cada máquina de acuerdo a las preferencias del tester. 
+
+Para ver más detalles de la renta de los equipos ir al siguiente enlace: [Renta de equipos](https://reacondicionados.linalca.com/renting/?gclid=CjwKCAiAp7GcBhA0EiwA9U0mto3sYABRsxKylawmcb5JTAahClqboqbyKGTudWyHaXBblFancIP_BBoCmAQQAvD_BwE).
+
+## TNT (Técnicas, Niveles y Tipos) de Pruebas
 | Nivel | Tipo | Técnica | Objetivo 
 | ------------------- | ---------- | :----------------: | :----------------:
 | Sistema | Funcional | Manual - Pruebas exploratorias  | Conocer de forma general los módulos de Vinilos app mediante pruebas exploratorias manuales |
