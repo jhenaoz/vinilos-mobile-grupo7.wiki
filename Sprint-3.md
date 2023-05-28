@@ -80,10 +80,11 @@ Reporte de las pruebas de accesibilidad en dispositivo android:
 | ------------------- | ---------- | :----------------: | :----------------: | :----------------:
 | 1 | Consulta de album         | acceder al menu de album sin albumes   | Vista vacia sin elementos |  ✅ |
 | 2 | Consulta de album         | acceder al menu de album con registros | Vista con imagen y nombre de los albumes scrolleable | ✅ |
-| 3 | Consulta de colecionista  | acceder al menu de colecionista con registros |  Vista con informacion del collecionista | ✅ |
+| 3 | Consulta de colecionista  | acceder al menu de colecionista con registros |  Vista con informacion de collecionistas | ✅ |
 | 4 | Consulta de colecionista  | acceder al menu de colecionista sin registros | Vista vacia sin elementos | ✅ |
 | 5 | Consulta de artistas      | acceder al menu de artistas con registros | Vista con imagen y nombre de los artistas scrolleable | ✅ |
 | 6 | Consulta de artistas      | acceder al menu de artistas sin registros y con error de red o sin internet | Vista de un toast mencionando error de red | ✅ |
+| 7 | Detalle de Coleccionistas| acceder desde coleccionistas para ver el detalle del coleccionista seleccionado| Vista de información del coleccionista | ✅ |
 
 ## Presupuesto de Pruebas
 | Recurso | Cantidad | Costo Hora (USD) | Total Horas | Costo Total (USD) 
