@@ -129,7 +129,7 @@ Para ver más detalles de la renta de los equipos ir al siguiente enlace: [Renta
 
 ### Video de ejecución de prueba automatizada Test Lab
 
-[Video TestLab Vinilos] (https://uniandes-my.sharepoint.com/:v:/g/personal/aa_perezm12_uniandes_edu_co/Ecs--iokJ3ZAt1ZBn1gbvgMBK28VJi8kuLgYpKTHWBx9Vw?e=1K7COF)
+https://uniandes-my.sharepoint.com/:v:/g/personal/aa_perezm12_uniandes_edu_co/Ecs--iokJ3ZAt1ZBn1gbvgMBK28VJi8kuLgYpKTHWBx9Vw?e=1K7COF
 
 ## Retroespectiva
 
